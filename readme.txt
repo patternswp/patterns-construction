@@ -2,9 +2,9 @@
 
 Contributors: patternswp, codersantosh
 Requires at least: 6.6
-Tested up to: 7.0
-Requires PHP: 7.0
-Stable tag: 2.0.0
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,7 +46,7 @@ Source: https://github.com/googlefonts/roboto
 === Images ===
 
 License: GNU GPL, Version 3, https://www.gnu.org/licenses/gpl-3.0.html
-patternswp-logo-default.png, patternswp-logo-green.png, logo files (logo-1.png to logo-5.png)
+patternswp-logo-default.png, patternswp-logo-green.png, logo files (Logo-1.png to Logo-5.png)
 Copyright © 2024, PatternsWP.com
 
 License: CC0 https://creativecommons.org/publicdomain/zero/1.0/
@@ -68,6 +68,11 @@ License: Apache License, Version 2.0, https://www.apache.org/licenses/LICENSE-2.
 Source: https://github.com/google/material-design-icons
 
 == Changelog ==
+
+= 2.0.1 =
+* Tested up to WordPress 7.2.
+* Requires PHP 7.4 or higher.
+* Fixed bundled logo image paths for case-sensitive filesystems.
 
 = 2.0.0 =
 * Hardening: 2.0.0 release — a11y (WCAG 1.4.12), review notice defaults, theme.json correctness, deploy.js parity with boilerplate.
